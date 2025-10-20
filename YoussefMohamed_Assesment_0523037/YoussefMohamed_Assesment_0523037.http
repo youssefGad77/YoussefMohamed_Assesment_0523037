@@ -1,0 +1,6 @@
+@YoussefMohamed_Assesment_0523037_HostAddress = http://localhost:5252
+
+GET {{YoussefMohamed_Assesment_0523037_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
